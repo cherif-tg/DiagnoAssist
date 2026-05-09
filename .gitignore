@@ -1,0 +1,8 @@
+#Les dossiers venv
+venv/
+*.csv
+#Les fichiers de logs
+*.log
+#Les fichiers de cache
+__pycache__/
+data/
