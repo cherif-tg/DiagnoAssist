@@ -5,5 +5,5 @@ venv/
 *.log
 #Les fichiers de cache
 __pycache__/
-data/
+
 *.env
